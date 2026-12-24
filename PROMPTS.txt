@@ -1,0 +1,39 @@
+==============================================================
+  PROMPTS DE IA UTILIZADOS
+  Autômatos Celulares (14028) - UFRPE - 2026.2
+  Gabriel Sabino Pinho Leite
+==============================================================
+
+Mensagens transcritas como foram digitadas. Anexos e textos
+encaminhados aparecem descritos entre colchetes.
+
+--------------------------------------------------------------
+  1. CLAUDE (Anthropic) - código, artigo e revisões
+--------------------------------------------------------------
+06/12  [colagem do e-mail do professor sobre as entregas finais]
+06/12  "Eu to pagando apenas autômatos celulares"
+06/12  "Modelo de propagação em grade, consegue fazer?"
+06/12  "É isso mesmo pra ser feito?"
+14/12  "Me explique novamente do que se trata essa entrega, que eu não entendi"
+14/12  "sim"
+14/12  [envio do link do repositório no GitHub]
+15/12  [anexo: e-mail do professor] "Tem alguma coisa pra melhorar além do que você propos ou da pra entregar assim?Lembrando o nome não é celio para esse trabalho, é gabriel"
+15/12  "Onde eu devo investigar?"
+15/12  [anexo: planilhas de entregas de 2024.2 e 2026.1]
+23/12  "Descreva tudo sobre automato celulares e onde está os arquivos no meu notebook"
+23/12  [anexo: relatório de conferência feito com o ChatGPT]
+23/12  [capturas da conferência do ChatGPT] "Responda o GPT"
+23/12  [anexo: lista de mensagens recuperada pelo ChatGPT] "Tem como deixar mais bonito e parecer que foi bem feito?"
+
+--------------------------------------------------------------
+  2. CHATGPT (OpenAI) - repositório local e conferência
+--------------------------------------------------------------
+14/12  "Tive essa conversa aqui no desktop, pode criar o reposítório local aqui e depois eu crio o do github e subo?"
+14/12  [mensagem com resultados da execução e erro de git push; não recuperada integralmente]
+23/12  [anexo: histórico do trabalho]
+23/12  [anexo: planilha de matriculados] "Veja tudo o que falta para eu entregar"
+23/12  [encaminhamento de resposta do Claude sobre o pacote de entrega]
+23/12  [encaminhamento de texto do Claude com respostas à conferência e pedido desta lista]
+
+Observação: a conversa de 14/12 com o ChatGPT não pôde ser
+recuperada por completo.
